@@ -1,10 +1,15 @@
 Welcome to the ChristopherPaul_TechJournal_SYS_255 wiki!
 
-Tech Journal - Week 1:
+**Tech Journal - Week 1:**
 
-vsphere.cyber.local
-
-viewportal.champlain.edu
+Important Websites:
+- vsphere.cyber.local
+- viewportal.champlain.edu
 
 [SYS 255 F19](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/Lab-1)
+
+
+**Tech Journal - Week 2:**
+
+TBD
 
