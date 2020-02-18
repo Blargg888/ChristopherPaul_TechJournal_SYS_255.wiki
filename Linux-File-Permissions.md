@@ -62,11 +62,11 @@ _Examples:_
 
 "ls -l" (Use this command in the directory you want to see file permissions for)
 
-**Alter rwx file permissions: **(Note: use these commands in the directories you want to be affected.)
+**Alter rwx file permissions: ** (Note: use these commands in the directories you want to be affected.)
 
-Remove read permissions from others: "chmod o-r *"
+_Remove read permissions from others:_ "chmod o-r *"
 
-Remove write permissions from a group: "chmod g-w *"
+_Remove write permissions from a group:_ "chmod g-w *"
 
 **Alter what user & group a file/directory belongs to:**
 
