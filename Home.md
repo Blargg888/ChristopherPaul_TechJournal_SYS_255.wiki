@@ -16,5 +16,7 @@ Important Websites:
 
 [Linux File Permissions](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/Linux-File-Permissions)
 
+[Deny SSH Permissions](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/Deny-SSH-Permissions)
+
 **Tech Journal - Week 5:**
 
