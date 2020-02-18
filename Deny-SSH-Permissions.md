@@ -7,6 +7,11 @@ Use "esc" key to finish editing
 
 Type ":exit" and hit return to exit editor.
 
+**How I did it:**
+
+In the /etc/ssh/sshd_config file, I found and edited a line that read "#PermitRootLogin yes" to say "#PermitRootLogin no"
+
+
 
 **How to check the user id of a user:**
 
