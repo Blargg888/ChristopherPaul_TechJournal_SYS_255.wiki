@@ -1,0 +1,8 @@
+Page that I used to help me do this:
+[Here](https://mediatemple.net/community/products/dv/204643810/how-do-i-disable-ssh-login-for-the-root-user)
+
+Use "Insert" key to edit.
+
+Use "esc" key to finish editing
+
+Type ":exit" and hit return to exit editor.
