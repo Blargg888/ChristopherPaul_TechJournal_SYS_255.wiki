@@ -14,6 +14,7 @@ Important Websites:
 
 **Tech Journal - Week 4:**
 
+[Linux File Permissions](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/Linux-File-Permissions)
 
-**Tech Journal - Week 5**
+**Tech Journal - Week 5:**
 
