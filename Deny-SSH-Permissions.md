@@ -6,3 +6,8 @@ Use "Insert" key to edit.
 Use "esc" key to finish editing
 
 Type ":exit" and hit return to exit editor.
+
+
+**How to check the user id of a user:**
+
+"id -u (username)"
