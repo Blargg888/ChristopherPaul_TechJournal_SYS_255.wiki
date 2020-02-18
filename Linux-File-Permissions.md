@@ -75,5 +75,8 @@ _Remove write permissions from a group:_ "chmod g-w *"
 "chown (user name):(group name) (file name)"
 
 
+**Extra:**
 
-Extra - [Visuals on Commands] (https://docs.google.com/document/d/1MMkDcIrEcfLcHFWO6TgcLlMq-Z2IgOeGmL0SCRW_1-8/edit)
+[Visuals on Some Commands](https://docs.google.com/document/d/1MMkDcIrEcfLcHFWO6TgcLlMq-Z2IgOeGmL0SCRW_1-8/edit)
+
+[Video on commands](https://drive.google.com/file/d/1Ik1D2q3U1UK0SnsT51dQCxB-gfklBaPh/view)
