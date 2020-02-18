@@ -60,7 +60,9 @@ _Examples:_
 
 **Display a file/directory's file permissions from the file/directory:**
 
-"ls -l" (Use this command in the directory you want to see file permissions for)
+"ls -l" 
+
+(Use this command in the directory you want to see file permissions for)
 
 **Alter rwx file permissions:** (Note: use these commands in the directories you want to be affected.)
 
