@@ -11,5 +11,9 @@ Important Websites:
 
 **Tech Journal - Week 2:**
 
-TBD
+
+**Tech Journal - Week 4:**
+
+
+**Tech Journal - Week 5**
 
