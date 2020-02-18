@@ -1,74 +1,74 @@
-Make directories:
+**Make directories:**
 
 "mkdir /(directory name)"
 
-Check all existing directories:
+**Check all existing directories:**
 
 "ls -l /"
 
-Change to another user:
+**Change to another user:**
 
 "su - (user name)"
 
-Create and write to a .txt file:
+**Create and write to a .txt file:**
 
 "echo (text) > (filename).txt"
 
-Create and Write to a .txt file in a certain position:
+**Create and Write to a .txt file in a certain position:**
 
 "echo (text) > (directory path + file name at the end)"
 
-Example:
+_Example:_
 
 "echo testing > /accounting/Test.txt"
 
-Add User + Password:
+**Add User + Password:**
 
 "useradd (name)"
 
 "passwd (name)"
 
-Add Group:
+**Add Group:**
 
 "groupadd (group name)"
 
-Add group members:
+**Add group members:**
 
 "usermod -aG (group name) (member name)"
 
-To add group member and remove them from all other groups:
+**To add group member and remove them from all other groups:**
 
 "usermod -G (group name) (member name)"
 
-How to check contents of a file/directory:
+**How to check contents of a file/directory:**
 
 "cat (directory path)"
 
-Examples:
+_Examples:_
 
 "cat /accounting/test.txt"
 
 "cat /home/alice/alice.txt"
 
-Display a User's File Permissions:
+**Display a User's File Permissions:**
 
 "ls -ld (name)"
 
-Display a directory's/group's file permissions:
+**Display a directory's/group's file permissions:**
 
 "ls -ld /(directory name)/"
 
-Display a file/directory's file permissions from the file/directory:
+**Display a file/directory's file permissions from the file/directory:**
 
 "ls -l" (Use this command in the directory you want to see file permissions for)
 
-Alter rwx file permissions: (Note: use these commands in the directories you want to be affected.)
+**Alter rwx file permissions: **(Note: use these commands in the directories you want to be affected.)
 
 Remove read permissions from others: "chmod o-r *"
 
 Remove write permissions from a group: "chmod g-w *"
 
-Alter what user & group a file/directory belongs to:
+**Alter what user & group a file/directory belongs to:**
 
 "chown (user name):(group name) (file name)"
 
