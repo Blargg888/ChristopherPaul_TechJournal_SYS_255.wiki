@@ -11,3 +11,7 @@ Type ":exit" and hit return to exit editor.
 **How to check the user id of a user:**
 
 "id -u (username)"
+
+**How to check information of all users:**
+
+"cat /etc/passwd"
