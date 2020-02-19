@@ -15,7 +15,7 @@ Important Websites:
 
 [Lab 2 - DNS and the ADDS Role](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/Lab-2---DNS-and-the-ADDS-role)
 
-
+[Lab 2 - ADNS and the ADDS Role - Part 2](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/Lab-2-DNS-and-the-ADDS-Role-Part-2)
 
 **Tech Journal - Week 4:**
 
