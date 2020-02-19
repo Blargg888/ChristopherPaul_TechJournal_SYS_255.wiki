@@ -11,6 +11,9 @@ Important Websites:
 
 **Tech Journal - Week 2:**
 
+[A Deeper Look at DNS](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/LAB-2---A-Deeper-Look-at-DNS)
+
+
 
 **Tech Journal - Week 4:**
 
