@@ -13,6 +13,8 @@ Important Websites:
 
 [A Deeper Look at DNS](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/LAB-2---A-Deeper-Look-at-DNS)
 
+[Lab 2 - DNS and the ADDS Role](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/Lab-2---DNS-and-the-ADDS-role)
+
 
 
 **Tech Journal - Week 4:**
