@@ -24,4 +24,5 @@ Important Websites:
 [Deny SSH Permissions](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/Deny-SSH-Permissions)
 
 **Tech Journal - Week 7:**
+
 [Drive Mapping](https://github.com/Blargg888/ChristopherPaul_TechJournal_SYS_255/wiki/Mapping-Network-Drive-to-a-Letter-Drive)
