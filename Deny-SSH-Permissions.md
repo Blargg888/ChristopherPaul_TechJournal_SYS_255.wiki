@@ -32,3 +32,12 @@ In the /etc/ssh/sshd_config file, I found and edited a line that read "#PermitRo
 "First, press the Esc key a few times. This will ensure vi is out of Insert mode and in Command mode.
     
 Second, type :q! and press Enter. This tells vi to quit without saving any changes. (If you do want to save your        changes, type :wq instead.)"
+
+**Restart sshd to activate changes**
+
+Command example:
+
+[root@root ~]# /etc/init.d/sshd restart
+Stopping sshd: [ OK ]
+Starting sshd: [ OK ]
+[root@root ~]#
