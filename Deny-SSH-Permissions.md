@@ -24,3 +24,11 @@ In the /etc/ssh/sshd_config file, I found and edited a line that read "#PermitRo
 **How to check information of all users:**
 
 "cat /etc/passwd"
+
+**How to exit the vi editor**
+
+(Note: information taken from [Howtogeek.com](www.howtogeek.com))
+
+"First, press the Esc key a few times. This will ensure vi is out of Insert mode and in Command mode.
+    
+Second, type :q! and press Enter. This tells vi to quit without saving any changes. (If you do want to save your        changes, type :wq instead.)"
