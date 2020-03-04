@@ -8,6 +8,7 @@ Use "esc" key to finish editing
 Type ":exit" and hit return to exit editor.
 
 **How I did it:**
+
 First, enter this file using a text editor "/etc/ssh/sshd_config"
 
 Example: "vi /etc/ssh/sshd_config"
