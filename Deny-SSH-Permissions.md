@@ -38,6 +38,9 @@ Second, type :q! and press Enter. This tells vi to quit without saving any chang
 Command example:
 
 [root@root ~]# /etc/init.d/sshd restart
+
 Stopping sshd: [ OK ]
+
 Starting sshd: [ OK ]
+
 [root@root ~]#
