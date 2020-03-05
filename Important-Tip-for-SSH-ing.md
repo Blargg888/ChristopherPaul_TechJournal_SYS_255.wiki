@@ -1,0 +1,1 @@
+Don't forget to create related A/AAAA file in the server manager in AD01's DNS section in order to get the ssh to work. Don't forget to check the "associated PTR file" box either.
